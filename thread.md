@@ -2,7 +2,7 @@
 
 ## 1/8
 
-In 2025, renewables generated more of the world's electricity than coal. In data going back to 1985, that had never happened before.
+In 2025, renewables generated more of the world's electricity than coal, according to Ember's data. In this dataset, which goes back to 1985, that had never happened before.
 
 I analysed 40 years of global electricity data. Here's what stands out 🧵
 
@@ -11,7 +11,7 @@ I analysed 40 years of global electricity data. Here's what stands out 🧵
 Renewables: 10,726 TWh (33.8% of supply)
 Coal: 10,472 TWh (33.0%)
 
-The gap is small, and renewables includes hydro, still the biggest single renewable source.
+It's close: the International Energy Agency puts the two virtually level. Renewables here includes hydro, still the largest single renewable source.
 
 ![Chart for post 2](charts/1_renewables_vs_coal.png)
 
@@ -39,7 +39,7 @@ But the growth is concentrated. China alone delivered 53% of the increase in sol
 
 And not everyone is sharing in it. From 2014 to 2024, Africa's generation rose 25%, but its population rose 27%.
 
-Electricity per person went from 646 to 635 kWh. The world average is 6x higher.
+Electricity per person went from 646 to 635 kWh. The world average is about 6x Africa's.
 
 ![Chart for post 6](charts/4_electricity_per_person.png)
 

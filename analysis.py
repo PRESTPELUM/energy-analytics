@@ -167,12 +167,13 @@ save(fig, "4_electricity_per_person.png")
 
 # ---------- Thread ----------
 posts = [
-    (f"In 2025, renewables generated more of the world's electricity than coal. "
-     f"In data going back to 1985, that had never happened before.\n\n"
+    (f"In 2025, renewables generated more of the world's electricity than coal, "
+     f"according to Ember's data. In this dataset, which goes back to 1985, that had never happened before.\n\n"
      f"I analysed 40 years of global electricity data. Here's what stands out 🧵", None),
     (f"Renewables: {renew[YEAR]:,.0f} TWh ({F['renewables_share_pct_2025']:.1f}% of supply)\n"
      f"Coal: {coal[YEAR]:,.0f} TWh ({F['coal_share_pct_2025']:.1f}%)\n\n"
-     f"The gap is small, and renewables includes hydro, still the biggest single renewable source.",
+     f"It's close: the International Energy Agency puts the two virtually level. "
+     f"Renewables here includes hydro, still the largest single renewable source.",
      "1_renewables_vs_coal.png"),
     (f"What changed? World generation grew by {demand:,.0f} TWh in 2025. "
      f"Solar and wind together grew by {solar_wind:,.0f} TWh, matching almost all of it.\n\n"
@@ -187,7 +188,7 @@ posts = [
     (f"And not everyone is sharing in it. From 2014 to 2024, Africa's generation rose "
      f"{africa_gen:.0f}%, but its population rose {africa_pop:.0f}%.\n\n"
      f"Electricity per person went from {pc_2014:,.0f} to {pc_2024:,.0f} kWh. "
-     f"The world average is {F['world_to_africa_ratio_2024']:.0f}x higher.",
+     f"The world average is about {F['world_to_africa_ratio_2024']:.0f}x Africa's.",
      "4_electricity_per_person.png"),
     ("My takeaway: clean power is now growing about as fast as demand. The next questions are "
      "whether it can outpace demand every year, and whether it reaches the places with the least power.", None),

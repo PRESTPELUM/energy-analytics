@@ -25,7 +25,11 @@ Authors: Pablo Rosado, Hannah Ritchie, Edouard Mathieu and Max Roser.
 
 - The repository was archived in April 2026. Newer data is on the
   [Our World in Data site](https://ourworldindata.org/datasets/energy/owid-energy), with different column names.
-- 2025 figures are recent and may be revised. The renewables lead over coal is only a few percent.
+- 2025 figures are recent and may be revised. The renewables lead over coal is only about 2%.
+- Sources differ on the headline. [Ember](https://ember-energy.org/latest-insights/global-electricity-review-2026/)
+  has renewables ahead of coal in 2025, while the
+  [International Energy Agency](https://www.iea.org/reports/global-energy-review-2026/electricity-supply)
+  says they virtually matched it.
 - "First time" means first in this dataset, whose world totals by source start in 1985.
 - "Renewables" includes hydro and bioenergy.
 - Only 90 countries report 2025 solar data, so the solar ranking covers those. The rest of the world is
