@@ -51,6 +51,6 @@ My takeaway: clean power is now growing about as fast as demand. The next questi
 
 Data: Our World in Data (Ember, Energy Institute), April 2026 release. 2025 figures may be revised.
 
-Analysis in Python with pandas and matplotlib.
+Code and charts: https://github.com/PRESTPELUM/energy-analytics
 
 Which country should I look at next?

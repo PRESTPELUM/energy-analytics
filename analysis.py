@@ -192,7 +192,7 @@ posts = [
     ("My takeaway: clean power is now growing about as fast as demand. The next questions are "
      "whether it can outpace demand every year, and whether it reaches the places with the least power.", None),
     ("Data: Our World in Data (Ember, Energy Institute), April 2026 release. 2025 figures may be "
-     "revised.\n\nAnalysis in Python with pandas and matplotlib.\n\nWhich country should I look at next?", None),
+     "revised.\n\nCode and charts: https://github.com/PRESTPELUM/energy-analytics\n\nWhich country should I look at next?", None),
 ]
 out = ["# Thread: the year renewables passed coal\n"]
 for i, (text, chart) in enumerate(posts, 1):
